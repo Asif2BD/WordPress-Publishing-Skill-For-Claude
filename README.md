@@ -745,3 +745,7 @@ This project is licensed under the GPL v3 License - see the [LICENSE](LICENSE) f
 <p align="center">
   Made with ❤️ by <a href="https://MAsifRahman.com">M Asif Rahman</a>
 </p>
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/asif2bd/wordpress-publishing-skill-for-claude.svg)](https://skill-history.com/asif2bd/wordpress-publishing-skill-for-claude)
